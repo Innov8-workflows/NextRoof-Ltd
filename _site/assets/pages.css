@@ -39,26 +39,60 @@
 .area-hub-link{margin-top:24px}
 .area-hub-link a{display:inline-flex;align-items:center;gap:7px;font-family:var(--display);font-weight:700;color:var(--ink);border-bottom:1.5px solid var(--ink);padding-bottom:2px}
 .area-hub-link svg{width:15px;height:15px}
-.hub-towns{background:var(--paper)}
-.hub-towns .h-sec{color:var(--ink)}
-.hub-towns .eyebrow{color:var(--muted)}
-.town-group{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1rem;letter-spacing:.04em;color:var(--ink);margin:34px 0 0}
-.town-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:14px}
-.town-card{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 18px;display:flex;flex-direction:column;gap:6px}
-.town-card--page{background:var(--ink);border-color:var(--ink)}
-.town-card h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.12rem;color:var(--ink);margin:0}
-.town-card--page h3,.town-card--page h3 a{color:#fff}
-.town-card h3 a{display:inline-flex;align-items:center;gap:6px}
-.town-card h3 svg{width:16px;height:16px;color:var(--brand)}
-.town-miles{font-family:var(--display);font-weight:700;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-dp)}
-.town-card--page .town-miles{color:var(--brand-lt)}
-.town-villages,.town-job{color:var(--muted);font-size:.9rem;margin:2px 0 0}
-.town-job strong{color:var(--ink)}
-.town-job a{color:var(--brand-dp);text-decoration:underline;text-underline-offset:2px}
-.town-card--page .town-villages,.town-card--page .town-job,.town-card--page .town-job strong{color:var(--on-ink-2)}
-.hub-not-listed{margin-top:30px;color:var(--muted);max-width:62ch}
-@media(max-width:1060px){.town-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.town-grid{grid-template-columns:1fr}}
+.hub-head{max-width:720px}
+.hub-head .h-sec{color:var(--ink)}
+.hub-head .eyebrow{color:var(--muted)}
+.hub-head p{color:var(--muted);margin:12px 0 0;line-height:1.6}
+.hub-regions{background:var(--paper)}
+.region-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:18px;margin-top:34px;align-items:stretch}
+.region{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px 24px 22px}
+.region--core{background:var(--ink);border-color:var(--ink);box-shadow:0 22px 44px -24px rgba(var(--ink-rgb),.8)}
+.region-label{display:inline-block;font-family:var(--display);font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-dp)}
+.region--core .region-label{color:var(--brand-lt)}
+.region h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.2rem;line-height:1.15;color:var(--ink);margin:6px 0 14px}
+.region--core h3{color:#fff}
+.region-towns{list-style:none;margin:0;padding:0}
+.region-towns li{display:flex;align-items:center;gap:10px;padding:11px 0;border-top:1px solid var(--line)}
+.region--core .region-towns li{border-top-color:rgba(255,255,255,.12)}
+.region-towns li>svg{width:16px;height:16px;flex:none;color:var(--brand)}
+.town-name{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:.98rem;letter-spacing:.02em;color:var(--ink)}
+.region--core .town-name{color:#fff}
+a.town-name{border-bottom:2px solid var(--brand)}
+.town-txt{display:flex;flex-direction:column;gap:1px;min-width:0}
+.town-txt a.town-name{align-self:flex-start}
+.town-county{font-size:.8rem;color:var(--muted)}
+.town-tag{margin-left:auto;font-size:.76rem;font-weight:600;color:var(--brand-dp);background:rgba(var(--brand-rgb),.08);border:1px solid rgba(var(--brand-rgb),.22);border-radius:99px;padding:3px 10px;white-space:nowrap}
+.region--core .town-tag{color:#fff;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22)}
+.town-tag:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.region-link{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-family:var(--display);font-weight:700;color:#fff;border-bottom:1.5px solid var(--brand-lt);padding-bottom:2px}
+.region-link svg{width:15px;height:15px;color:var(--brand-lt)}
+.hub-jobs{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.job-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:34px}
+.job-card{grid-column:span 2;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:var(--r-lg);padding:22px 24px;scroll-margin-top:110px}
+.job-card:nth-child(-n+2){grid-column:span 3}
+.job-card:target{box-shadow:0 0 0 3px rgba(var(--brand-rgb),.35)}
+.job-head{display:flex;flex-direction:column;gap:4px}
+.job-town{display:inline-flex;align-items:center;gap:7px;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.15rem;color:var(--ink)}
+.job-town svg{width:18px;height:18px;color:var(--brand)}
+.job-what{font-family:var(--display);font-weight:700;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-dp)}
+.job-card blockquote{margin:16px 0 0;flex:1}
+.job-card blockquote p{margin:0;color:var(--ink);font-size:1rem;line-height:1.65}
+.job-foot{display:flex;flex-direction:column;gap:10px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.job-who{font-weight:700;color:var(--ink);font-size:.92rem}
+.job-links{display:flex;flex-wrap:wrap;gap:8px}
+.job-links a{display:inline-flex;align-items:center;gap:5px;font-size:.82rem;font-weight:600;color:var(--ink);background:var(--paper-2);border:1px solid var(--line);border-radius:99px;padding:5px 11px}
+.job-links a svg{width:13px;height:13px;color:var(--brand)}
+.job-links a:hover{border-color:var(--brand)}
+.hub-team{background:var(--paper)}
+.team-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:30px;background:var(--ink);border-radius:var(--r-lg);overflow:hidden}
+.team-fact{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px;padding:22px 14px;color:var(--on-ink-2);font-size:.86rem;border-left:1px solid rgba(255,255,255,.1)}
+.team-fact:first-child{border-left:0}
+.team-fact strong{font-family:var(--display);font-weight:800;font-size:2.1rem;line-height:1;color:#fff}
+.team-fact-icon{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff}
+.team-fact-icon svg{width:18px;height:18px}
+.hub-grid--four{grid-template-columns:repeat(4,1fr);margin-top:26px}
+@media(max-width:1060px){.region-grid{grid-template-columns:1fr 1fr}.region--core{grid-column:1/-1}.job-grid{grid-template-columns:1fr 1fr}.job-card,.job-card:nth-child(-n+2){grid-column:auto}.hub-grid--four{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.region-grid,.job-grid{grid-template-columns:1fr}.team-facts{grid-template-columns:1fr 1fr}.team-fact:nth-child(3){border-left:0}.team-fact:nth-child(n+3){border-top:1px solid rgba(255,255,255,.1)}.hub-grid--four{grid-template-columns:1fr 1fr;gap:12px}.hub-grid--four .hub-card-body>span{display:none}.hub-grid--four .hub-card-body strong{font-size:.86rem;margin:0}}
 .about-page .about-grid{align-items:start}
 .about-collage{position:relative;padding:0 0 64px}
 .about-collage figure{border-radius:var(--r);overflow:hidden;background:var(--paper-2);margin:0}
