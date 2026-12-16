@@ -93,6 +93,11 @@ a.town-name{border-bottom:2px solid var(--brand)}
 .hub-grid--four{grid-template-columns:repeat(4,1fr);margin-top:26px}
 @media(max-width:1060px){.region-grid{grid-template-columns:1fr 1fr}.region--core{grid-column:1/-1}.job-grid{grid-template-columns:1fr 1fr}.job-card,.job-card:nth-child(-n+2){grid-column:auto}.hub-grid--four{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.region-grid,.job-grid{grid-template-columns:1fr}.team-facts{grid-template-columns:1fr 1fr}.team-fact:nth-child(3){border-left:0}.team-fact:nth-child(n+3){border-top:1px solid rgba(255,255,255,.1)}.hub-grid--four{grid-template-columns:1fr 1fr;gap:12px}.hub-grid--four .hub-card-body>span{display:none}.hub-grid--four .hub-card-body strong{font-size:.86rem;margin:0}}
+
+.region-grid>*,.job-grid>*{min-width:0}
+.areas--hub .h-sec{overflow-wrap:break-word}
+@media(max-width:640px){.region{padding:20px 18px 18px}.region-towns li{flex-wrap:wrap;row-gap:4px}.town-txt{flex:1 1 auto}}
+@media(max-width:400px){.areas--hub .h-sec{font-size:1.6rem}}
 .about-page .about-grid{align-items:start}
 .about-collage{position:relative;padding:0 0 64px}
 .about-collage figure{border-radius:var(--r);overflow:hidden;background:var(--paper-2);margin:0}
